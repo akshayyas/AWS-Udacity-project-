@@ -30,9 +30,9 @@ Ensured best security practices by disabling public write access and managing ob
 
 🌐 Hosted URLs
 
-S3 Website Endpoint: http://my-869203604871-bucket.s3-website-us-east-1.amazonaws.com/
+S3 Website Endpoint: http://my-684303175635-bucket.s3-website-us-east-1.amazonaws.com
 
-CloudFront Distribution: https://d3hw5dydumnhjk.cloudfront.net/
+CloudFront Distribution: https://d3kmk7urddyjyk.cloudfront.net/
 
 The CloudFront URL provides global access to the website via AWS edge locations, ensuring fast load times for users worldwide.
 
